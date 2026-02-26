@@ -1,0 +1,45 @@
+可在js.design官方参与设计
+  https://js.design/f/sgw4rc?p=q1TFujaKgv&mode=design&linkelement=64-1096
+
+设计界面CSS参考
+
+主界面：总览
+left: -15145px;
+top: 1481px;
+width: 1358px;
+height: 964px;
+opacity: 1;
+background: url(https://img.js.design/assets/img/693919778d23e6b152d72277.jpg#0b0c114e345c4f7b63a9d9a47cd6a323);
+
+NAS存储管理界面
+页面组件代码——<js-frame src="/backend/elements/js_uwnTDcqhhy4"/>
+left: -13273px;
+top: 778px;
+width: 1358px;
+height: 964px;
+opacity: 1;
+background: url(https://img.js.design/assets/img/693919778d23e6b152d72277.jpg#0b0c114e345c4f7b63a9d9a47cd6a323);
+
+集中存储管理界面
+left: -13273px;
+top: 2045px;
+width: 1358px;
+height: 964px;
+opacity: 1;
+background: url(https://img.js.design/assets/img/693919778d23e6b152d72277.jpg#0b0c114e345c4f7b63a9d9a47cd6a323);
+
+主机信息
+left: -11380px;
+top: 778px;
+width: 1358px;
+height: 964px;
+opacity: 1;
+background: url(https://img.js.design/assets/img/693919778d23e6b152d72277.jpg#0b0c114e345c4f7b63a9d9a47cd6a323);
+
+虚拟机信息
+left: -9534px;
+top: -5286px;
+width: 1358px;
+height: 964px;
+opacity: 1;
+background: url(https://img.js.design/assets/img/693919778d23e6b152d72277.jpg#0b0c114e345c4f7b63a9d9a47cd6a323);
